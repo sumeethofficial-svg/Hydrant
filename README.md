@@ -7,8 +7,6 @@ Hydrant keeps every definition in a HydraDB graph and hands the agent only what 
 lookups those tools depend on, and the entities it has already resolved. Every finished task rewrites a little
 of the graph, so the next answer is sharper.
 
-- Live demo: `<your live link>`
-- Walkthrough: `<your Loom link>`
 
 ![Held-out complete-context rate rising with usage](docs/curve.svg)
 
